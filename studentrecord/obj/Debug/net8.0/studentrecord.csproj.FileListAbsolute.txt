@@ -1,0 +1,14 @@
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\bin\Debug\net8.0\studentrecord.exe
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\bin\Debug\net8.0\studentrecord.deps.json
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\bin\Debug\net8.0\studentrecord.runtimeconfig.json
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\bin\Debug\net8.0\studentrecord.dll
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\bin\Debug\net8.0\studentrecord.pdb
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.AssemblyInfoInputs.cache
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.AssemblyInfo.cs
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.csproj.CoreCompileInputs.cache
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.dll
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\refint\studentrecord.dll
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.pdb
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\studentrecord.genruntimeconfig.cache
+C:\Users\amerb\OneDrive\Desktop\vs project\studentrecord\studentrecord\obj\Debug\net8.0\ref\studentrecord.dll
